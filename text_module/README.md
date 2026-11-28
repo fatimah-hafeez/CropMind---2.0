@@ -66,3 +66,6 @@ needed.
 - Gemini model names change over time. Check that `gemini-3.5-flash-lite` is still
   available before the demonstration.
 - Nothing is saved: no symptom text is stored, and no history is kept.
+- The explanation is free text from the language model. The code checks only that it is not empty, so its content is not controlled.
+- The worst case wait is about 60 seconds, when both providers time out (30 seconds each).
+- The symptom description is sent to Groq and to Google (Gemini). The module does not save it, but it leaves the computer and the text route needs an internet connection.
